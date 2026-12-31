@@ -1,0 +1,57 @@
+{
+  "project": "To the Best of My Recollection",
+  "lock": 2,
+  "madeAt": "2026-12-31T12:59:07.490Z",
+  "howToCheck": "hash = sha256(salt bytes + id + \"\\n\" + text), text in UTF-8",
+  "previousLock": "943f2b3512e874d370562dce9ef683b357420c24d9415a6243ffb9a1160e395d",
+  "entries": [
+    {
+      "id": "D-2026-01-14",
+      "hash": "0f875627b721bd82ac293edc1cadc0f4364340ad88cd403c0e4b3ac3c60b4ae0"
+    },
+    {
+      "id": "D-2026-02-12",
+      "hash": "fb652b8c628a08a8b69c011793dfbc33c8e83bd2c4d1c1812b20e8331978fb27"
+    },
+    {
+      "id": "D-2026-03-10",
+      "hash": "412098a52a74639d5873c4cc28474f7afeb177874d437cc85893ba11a1daf0d2"
+    },
+    {
+      "id": "D-2026-04-18",
+      "hash": "4df865301c7b68e1ed28d9f598ab39ddb1ff97e2864164d23575833dc4f9609c"
+    },
+    {
+      "id": "D-2026-05-16",
+      "hash": "6425861c0f67964730f9a72db59b34837984f390400290990182ba7e5226e184"
+    },
+    {
+      "id": "D-2026-06-22",
+      "hash": "a430344435e12b2190d4b16794406e729cc8c465fdecc951511a5f6805b99319"
+    },
+    {
+      "id": "D-2026-07-21",
+      "hash": "2646ee71485491edacd5b66bbdd44d7b5145a53575c310efe615cae1e726e1b3"
+    },
+    {
+      "id": "D-2026-08-05",
+      "hash": "32938cbbc618addd51cc1d9ace97b8ac9f8160e6acd315af6118e50d124ce567"
+    },
+    {
+      "id": "D-2026-09-17",
+      "hash": "b8bce28b8e31c073342600b860f74f8635906230d4b14042cd1b28e070e24f4f"
+    },
+    {
+      "id": "D-2026-10-01",
+      "hash": "4a78a62c7e4a4ca063cc0d0a10e4ed65f5cb34ada16f8869ed92aaa1d2ccada7"
+    },
+    {
+      "id": "D-2026-11-28",
+      "hash": "c5347f019ea3af5fe5f1c4548a73e720c9ef3329b3b99f5661a64e97975a845e"
+    },
+    {
+      "id": "D-2026-12-28",
+      "hash": "4e8ecb5ba28430c47dbb86757803606061bd839796cbd6e9f1a2c1f8c330cbe9"
+    }
+  ]
+}
