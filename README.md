@@ -8,6 +8,8 @@ then did I check what I had written against my emails, photos and browser histor
 
 This is the site that shows both versions: blue is what I remembered, red is what the records say.
 
+**[Open the site](https://to-the-best-of-my-recollection.vercel.app)** or [watch the demo video](https://youtu.be/KAZMoChutv8).
+
 Made for the [DEV New Year Challenge](https://dev.to/challenges/new-year-2026-12-30).
 
 ## What came out
