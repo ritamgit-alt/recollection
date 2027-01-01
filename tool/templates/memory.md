@@ -5,7 +5,7 @@
 
 # Already seen
 > What from 2026 have you already looked at in the last week or so? Photos, recap
-> screens, and the GitHub and DEV dates Claude mentioned in the chat all count.
+> screens, and the GitHub and DEV dates an AI assistant mentioned in a chat all count.
 
 
 # My page
