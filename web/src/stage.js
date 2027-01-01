@@ -81,7 +81,7 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
   const pointer = { x: -1e4, y: -1e4, sx: 0, sy: 0, moved: 0, blocked: false };
   const peek = new Float32Array(N), peeking = new Set(), dimmed = new Float32Array(N), thrown = new Map();
   let ripples = [], theirs = new Map();
-  const state = { looseness: 0, looseGoal: 0, scene: '', first: true, hover: -1, wash: 0, gust: 0, rush: 0, y: scrollY, last: 0, turn: 0, fall: 0, focus: null, grab: null, canPeek: false, top: HOME, arriving: [0, 90, 180, 270, 364], running: true };
+  const state = { looseness: 0, looseGoal: 0, scene: '', first: true, hover: -1, wash: 0, gust: 0, rush: 0, y: scrollY, last: 0, turn: 0, fall: 0, focus: null, grab: null, canPeek: false, touch: false, kept: -1, raised: null, top: HOME, arriving: [0, 90, 180, 270, 364], running: true };
   let W = 1, H = 1, D = 1;
 
   function resize() {
@@ -121,13 +121,24 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
   // The sheet under the pointer right now, so a quick click or a tap never picks the one before it.
   function under() {
     if (!state.reach || pointer.blocked) return -1;
+    // Once the blank sheets have fallen there is room around the rest, so a finger can be less exact.
+    const give = state.touch && state.reach.onlyKept ? 2 : 1;
     let best = -1, close = 1e9;
     for (let i = 0; i < N; i++) {
       if (key[i] !== 'wall' || state.last * 1000 - start[i] - wait[i] < 1250 || (state.reach.onlyKept && !kept(i))) continue;
       const o = i * FIELDS, s = D / (D - now[o + 2]), dx = Math.abs(now[o] * s + W / 2 - pointer.x), dy = Math.abs(H / 2 - now[o + 1] * s - pointer.y);
-      if (dx < state.reach.x && dy < state.reach.y && dx + dy < close) { close = dx + dy; best = i; }
+      if (dx < state.reach.x * give && dy < state.reach.y * give && dx + dy < close) { close = dx + dy; best = i; }
     }
     return best;
+  }
+  // A finger has no resting place, so a tapped sheet stays up until the next tap. Tapping the raised sheet means that sheet, not the ones it covers.
+  const over = (r) => Boolean(r) && Math.abs(pointer.x - r.x) < r.w / 2 && Math.abs(pointer.y - r.y) < r.h / 2;
+  function chosen() {
+    const r = state.raised, k = state.kept;
+    if (k < 0 || !state.reach || (state.reach.onlyKept && !kept(k))) { state.kept = -1; return under(); }
+    if (over(r)) return k;
+    const i = under();
+    return i < 0 ? k : i;
   }
   const nameBlank = (i) => {
     if (i < 0) return;
@@ -161,7 +172,7 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
     const fall = name === 'turn' ? clamp((run - 0.6) / 0.28) : name === 'page' || name === 'days' ? 1 : 0;
     state.wash = calm || state.first ? turn : mix(state.wash, turn, soft(0.14));
     document.documentElement.style.setProperty('--turned', state.wash.toFixed(4));
-    if (name !== state.scene) { state.scene = name; state.top = name === 'proof' ? indexOf('2026-11-28') : HOME; onHover(null); state.hover = -1; state.grab = null; }
+    if (name !== state.scene) { state.scene = name; state.top = name === 'proof' ? indexOf('2026-11-28') : HOME; onHover(null); state.hover = state.kept = -1; state.raised = null; state.grab = null; }
 
     const docks = new Map(), tabs = new Map();
     active.querySelectorAll('[data-sheet]').forEach((el) => docks.set(indexOf(el.dataset.sheet), el));
@@ -203,7 +214,7 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
         if (landedAt[i] && dock.dataset.landed === undefined) dock.dataset.landed = '';
       }
     }
-    let hover = under();
+    let hover = chosen();
     state.canPeek = interactive && turn === 1;
     if (turn < 1 && peeking.size) peeking.clear();
     if (state.grab) hover = state.grab.i;
@@ -242,6 +253,7 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
         sx *= mix(1, big, up); sy *= mix(1, big, up); z = mix(z, 160, up);
         const s = mix(1, (D - 160) / D, up); x *= s; y *= s; sx *= s; sy *= s;
       }
+      if (i === hover) state.raised = { x: x + W / 2, y: H / 2 - y, w: sx, h: sy };
       const toss = thrown.get(i);
       if (toss) { x += toss.x; y += toss.y; z += 12; }
       e3.set(now[o + 3] * (1 - up), now[o + 4] * (1 - up) + flip * Math.PI, now[o + 5] - (toss ? Math.max(-0.8, Math.min(0.8, toss.vx * 0.0006)) : 0));
@@ -265,7 +277,7 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
   // With a mouse, a sheet can be pulled off the wall and thrown. It always finds its way back to its day.
   const take = (ev) => {
     move(ev);
-    state.dragged = false;
+    state.dragged = false; state.touch = ev.pointerType !== 'mouse';
     const i = under();
     if (ev.pointerType !== 'mouse' || ev.button || i < 0) return;
     state.grab = { i, x: ev.clientX, y: ev.clientY };
@@ -277,13 +289,22 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
   // A click ripples through the wall, then turns the sheet over or, in the visitor's own year, picks it up to write on.
   const click = (ev) => {
     // A button pressed from the keyboard also sends a click, wherever the mouse happens to rest.
+    // Lifting a finger has already cleared the pointer, so a tap says again where it was.
+    if (state.touch) move(ev);
     if (state.dragged || pointer.blocked || onControl(ev.target) || !['wall', 'turn', 'yours'].includes(state.scene)) return;
     ripple(ev.clientX, ev.clientY);
-    const i = under();
+    const i = chosen(), again = i === state.kept;
+    if (state.touch) {
+      const hit = i >= 0 && (!again || over(state.raised));
+      if (!hit || (state.scene === 'wall' && again)) { state.kept = -1; leave(); return; }
+      state.kept = i; leave();
+    }
     if (i < 0) return;
+    if (state.touch && i !== state.hover) { state.hover = i; nameBlank(i); tell(); onFlick(); }
     state.hover = i;
     if (state.scene === 'yours') onPick(YEAR[i].date);
-    else if (state.canPeek) { peeking.has(i) ? peeking.delete(i) : peeking.add(i); onFlick(); tell(); }
+    // With a finger, the first tap lifts the sheet to read it and the next one turns it over.
+    else if (state.canPeek && (again || !state.touch)) { peeking.has(i) ? peeking.delete(i) : peeking.add(i); onFlick(); tell(); }
   };
   addEventListener('click', click); addEventListener('pointerup', letGo); document.addEventListener('selectstart', noSelect);
   addEventListener('pointermove', move, { passive: true });

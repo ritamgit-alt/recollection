@@ -102,6 +102,8 @@ input[type=date] { font: 600 1.0625rem/1.5rem "Hanken Grotesk", system-ui, sans-
 .editor textarea:focus-visible { outline: 0; }
 .hang .words p { margin-top: .5rem; max-width: 46em; }
 .hang .words .caption { font-weight: 600; min-height: var(--line); }
+/* On a phone a long line takes two rows. Keeping room for both stops the wall moving under your finger. */
+@media (max-width: 600px) { .hang .words .caption { min-height: calc(var(--line) * 2); } }
 .steps { display: grid; }
 .steps > div { grid-area: 1 / 1; opacity: 0; transition: opacity .35s; }
 .steps > .on { opacity: 1; }
@@ -138,6 +140,7 @@ mark { background: none; color: inherit; }
 [data-view=record] mark.none { color: var(--pencil); }
 .notes { list-style: none; padding: 0; color: var(--red); }
 .notes li::before { content: "✓"; position: absolute; left: 0; font-weight: 600; }
+.notes :is(.date, .wrong)::before { content: "×"; }
 .notes .none { color: var(--pencil); }
 .notes .none::before { content: "?"; }
 [data-view=memory] .add { display: none; }

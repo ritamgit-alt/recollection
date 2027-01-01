@@ -22,6 +22,13 @@ export async function drawDates(randomness) {
 
 export const beaconIsSound = async (d) => await sha256Hex(bytes(d.signature)) === d.randomness;
 
+export const drandUrl = (round) => `https://api.drand.sh/public/${round}`;
+export async function readDrand(round) {
+  const res = await fetch(drandUrl(round));
+  if (!res.ok) throw new Error(`drand answered ${res.status}`);
+  return (await res.json()).randomness;
+}
+
 export function memoFrom(tx) {
   if (!tx || tx.meta?.err) return null;
   return tx.transaction.message.instructions.find((i) => i.program === 'spl-memo')?.parsed ?? null;

@@ -45,7 +45,7 @@ You need Node 22 or newer. I tested it on 23.7.
 npm install
 npm run dev      # http://127.0.0.1:5173
 npm run build    # writes the finished site to dist/
-npm test         # 54 tests
+npm test         # 58 tests
 ```
 
 It uses React, three.js and Vite. The wall is one instanced mesh of 365 sheets with its own shader. The paper sounds are

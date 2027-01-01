@@ -4,7 +4,8 @@ import { createHash } from 'node:crypto';
 import { YEAR, indexOf, wallGrid, wallSpot, turnAt, fallAt, rippleAt } from '../web/src/year.js';
 import { yearFile, countNamed } from '../web/src/theirs.js';
 import { claim } from '../web/src/claim.js';
-import { fingerprintWith } from '../web/src/proof.js';
+import { readFileSync } from 'node:fs';
+import { fingerprintWith, STEPS, sortOfEntries } from '../web/src/proof.js';
 import { entryCode } from '../site/verify.js';
 
 test('the year has 365 days in order, and finds each one again', () => {
@@ -68,4 +69,28 @@ test('a claim seen again before writing keeps that note, out of its sentence', (
   assert.equal(c.What, 'I went out');
   assert.equal(c.seen, true);
   assert.equal(claim({ text: 'What: I went out\nWhen: 1 June\nWhere: \nSure: 90' }).seen, false);
+});
+
+const read = (p) => JSON.parse(readFileSync(new URL(`../public/${p}`, import.meta.url), 'utf8'));
+const draw = async (answer) => {
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url) => { assert.match(String(url), /drand.*6776261/); return answer(); };
+  try { return await STEPS[2][1]({ dice: read('dice.json'), receipts: [read('lock1.receipt.json')] }); } finally { globalThis.fetch = real; }
+};
+test('the dice check asks drand for the number', async () => {
+  const { randomness } = read('dice.json');
+  const out = await draw(() => Response.json({ round: 6776261, randomness }));
+  assert.equal(out.ok, true);
+  assert.match(out.text, /drand/);
+});
+test('the dice check fails when drand has a different number', async () => {
+  assert.equal((await draw(() => Response.json({ round: 6776261, randomness: 'ab'.repeat(32) }))).ok, false);
+});
+test('the dice check says so when drand does not answer', async () => {
+  const out = await draw(() => { throw new Error('offline'); });
+  assert.equal(out.ok, true);
+  assert.match(out.text, /didn’t answer.*my copy/);
+});
+test('the entries on the page are counted by kind', () => {
+  assert.equal(sortOfEntries([{ id: 'C01', verdict: 'right' }, { id: 'D-2026-03-10', verdict: 'none' }, { id: 'P01' }, { id: 'S01' }]), '2 entries, 1 paragraph of my page, and my note about what I’d already seen');
 });

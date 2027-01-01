@@ -155,7 +155,7 @@ function Turn({ hover, stage }) {
       <div className="still">
         <div className="words steps">
           {lines.map(([h, p], i) => <div key={h} className={i === step ? 'on' : ''} inert={i !== step}><h2>{h}</h2><p>{p}</p></div>)}
-          <p className="caption">{step < 3 ? '\u00a0' : !hover?.turned ? touch ? 'Touch a sheet to turn it over.' : 'Point at a sheet to read it. Click to turn it over.' : `${sayDay(hover.date)}. ${hover.peek ? (frontOf[hover.date] ? `${frontOf[hover.date]}.` : 'I didn’t name this day.') : backOf[hover.date]}`}</p>
+          <p className="caption">{step < 3 ? '\u00a0' : !hover?.turned ? touch ? 'Touch a sheet. Touch again to turn it over.' : 'Point at a sheet to read it. Click to turn it over.' : `${sayDay(hover.date)}. ${hover.peek ? (frontOf[hover.date] ? `${frontOf[hover.date]}.` : 'I didn’t name this day.') : backOf[hover.date]}`}</p>
         </div>
         <div className="wall" data-wall />
       </div>
@@ -247,7 +247,7 @@ function Every() {
     <section className="read" data-scene="page">
       <div className="paper wide">
         <h2>Mostly, I left things out</h2>
-        <p>The records back {n.right} of the {n.total} entries I locked. {n.date} have the wrong date, {n.wrong} is plainly wrong, and {n.none} have no record at all. I kept {n.private} private.{n.unchecked > 0 && ` ${n.unchecked} are still to be checked.`}</p>
+        <p>The records back {n.right} of the {n.total} entries I locked. {n.date} have the wrong date, {n.wrong} is plainly wrong, and {n.none} have no record at all. I kept {n.private} private, and {site.privatePages.length === 2 ? 'two paragraphs' : 'part'} of the page I wrote.{n.unchecked > 0 && ` ${n.unchecked} are still to be checked.`}</p>
         <details><summary>{n.unchecked > 0 ? 'See every entry checked so far' : 'See every entry I’m sharing'}</summary><ol className="all">
           {site.shown.filter((e) => e.verdict).map((e) => {
             const c = e.id[0] === 'C' && claim(e), text = c ? `${c.What}, ${c.When}.` : `${sayDay(e.id.slice(2))}: ${e.text}`;
@@ -286,7 +286,7 @@ function Proof({ stage }) {
         <h3>Check all of it</h3>
         <p>I turned every entry into a code, then put one code for each lock on Solana’s test network, which stamped the time. Your browser can check them now. You don’t need an account or a wallet.</p>
         <div className="buttons"><button onClick={check} disabled={busy}>{busy ? 'Checking' : steps.length ? 'Check again' : 'Check the proof'}</button></div>
-        <ol className="checks" aria-live="polite">{steps.map((s, i) => <li key={i} className={s.ok ? 'ok' : s.ok === false ? 'bad' : ''}>{s.text}{s.link && <> <a href={s.link} target="_blank" rel="noopener">See it on Solana</a></>}</li>)}</ol>
+        <ol className="checks" aria-live="polite">{steps.map((s, i) => <li key={i} className={s.ok ? 'ok' : s.ok === false ? 'bad' : ''}>{s.text}{s.link && <> <a href={s.link} target="_blank" rel="noopener">{s.see ?? 'See it on Solana'}</a></>}</li>)}</ol>
         <h3>What this can’t prove</h3>
         <p>It can’t prove I didn’t look first. In the days before, I had seen some of my 2026 already, and I locked this note about it:</p>
         <p className="ink note">{by.S01.text}</p>
