@@ -1,0 +1,703 @@
+{
+ "count": {
+  "right": 30,
+  "date": 5,
+  "wrong": 1,
+  "none": 11,
+  "private": 5,
+  "unchecked": 0,
+  "total": 52
+ },
+ "year": {
+  "named": [
+   "2026-04-27",
+   "2026-04-30",
+   "2026-05-06",
+   "2026-05-27",
+   "2026-06-01",
+   "2026-06-25",
+   "2026-07-16",
+   "2026-08-25",
+   "2026-08-26",
+   "2026-08-27",
+   "2026-10-01",
+   "2026-11-02",
+   "2026-12-13",
+   "2026-12-30"
+  ],
+  "found": [
+   "2026-01-05",
+   "2026-03-10",
+   "2026-03-18",
+   "2026-03-19",
+   "2026-04-18",
+   "2026-04-24",
+   "2026-05-14",
+   "2026-05-22",
+   "2026-06-11",
+   "2026-06-22",
+   "2026-07-02",
+   "2026-07-21",
+   "2026-08-10",
+   "2026-08-12",
+   "2026-08-14",
+   "2026-08-24",
+   "2026-09-02",
+   "2026-09-17",
+   "2026-10-10",
+   "2026-10-20",
+   "2026-11-05",
+   "2026-11-28",
+   "2026-12-23",
+   "2026-12-28"
+  ],
+  "sheets": {
+   "2026-04-27": "The university’s portal has the same day.",
+   "2026-04-30": "The offer email came that day.",
+   "2026-05-06": "6 May, to the day.",
+   "2026-05-27": "27 May, to the day.",
+   "2026-06-01": "Not this day. It was 11 June.",
+   "2026-06-25": "My papers were logged at 9:29.",
+   "2026-07-16": "The decision has this date.",
+   "2026-08-25": "Nothing shows this.",
+   "2026-08-26": "My boarding pass is stamped.",
+   "2026-08-27": "Due to land at 13:25.",
+   "2026-10-01": "A park, with about a dozen people. I had forgotten.",
+   "2026-12-30": "The first files, that evening.",
+   "2026-03-10": "One search and one photo of a screen.",
+   "2026-01-05": "I searched for universities in Lithuania.",
+   "2026-03-18": "Reading about courses in Vilnius.",
+   "2026-03-19": "Looking at universities in Poland.",
+   "2026-04-18": "I had started a draft application.",
+   "2026-04-24": "I sent the application.",
+   "2026-05-14": "The university received my fee.",
+   "2026-05-22": "The police verification was finished.",
+   "2026-06-11": "My permit application went in.",
+   "2026-06-22": "Reading about travel insurance.",
+   "2026-07-02": "My immigration interview.",
+   "2026-07-21": "Writing to the university.",
+   "2026-08-10": "I flew to Delhi again.",
+   "2026-08-12": "Looking at a first flat.",
+   "2026-08-14": "A room and a flight, both confirmed.",
+   "2026-08-24": "The airline wrote to me.",
+   "2026-09-02": "A lecture room. Seven semesters to go.",
+   "2026-09-17": "A map, with a pin on home.",
+   "2026-10-10": "An energy drink, held up for a photo.",
+   "2026-10-20": "Five speakers, fifteen slides.",
+   "2026-11-02": "They thanked me for applying.",
+   "2026-11-05": "When could I come to Chinese class?",
+   "2026-11-28": "Army trucks, then a huge crowd.",
+   "2026-12-13": "An evening of JavaScript questions.",
+   "2026-12-23": "A green racing car, built from LEGO.",
+   "2026-12-28": "A pistachio doughnut."
+  }
+ },
+ "privatePages": [
+  "P06",
+  "P08"
+ ],
+ "game": [
+  "C19",
+  "C02",
+  "C16",
+  "C10",
+  "C28",
+  "C31",
+  "C26",
+  "C17"
+ ],
+ "shown": [
+  {
+   "id": "S01",
+   "lock": 1,
+   "salt": "3ef8c9c4555a6a2d3dda21a7a6febbae2a3410b8f044780bdc4fcc98aa10593a",
+   "text": "In the last week or so, before writing this, I looked back through photos from earlier in 2026.\nI saw year-end recaps: Apple Music Replay 2026 and a year in review.\nI also looked at my GitHub, my Maps history and my calendar.\nWhile planning this project, an AI assistant mentioned some of my 2026 GitHub and DEV dates in our chat."
+  },
+  {
+   "id": "P01",
+   "lock": 1,
+   "salt": "21a8911dc8fbe1bb202745c7c7acf3c32c9e5e894bf6e7e18331bd61a2d4e6d8",
+   "text": "At the start of 2026 I was still at home in Kolkata. In January I started learning how to cook. In February I got back into contributing to open source, and sometime in March I started thinking about going back to college after all these years.",
+   "marks": [
+    {
+     "find": "In January I started learning how to cook.",
+     "verdict": "none",
+     "note": "No photo or video from January shows it."
+    },
+    {
+     "find": "In February I got back into contributing to open source",
+     "verdict": "none",
+     "note": "My GitHub is empty for February."
+    },
+    {
+     "find": "sometime in March I started thinking about going back to college",
+     "verdict": "date",
+     "note": "I searched for universities on 5 January."
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "lock": 1,
+   "salt": "6e70c4e22490d6ba180c9d06c19bd79dd1bb5333b97f24184c94260825f817ed",
+   "text": "In spring I mostly spent my time figuring out where to study. I applied to Vilnius University in April and got accepted on the 30th. May was mostly paperwork, police verification and paying my tuition fees.",
+   "marks": [
+    {
+     "find": "I applied to Vilnius University in April",
+     "verdict": "right",
+     "note": "I sent the application on 24 April."
+    },
+    {
+     "find": "got accepted on the 30th",
+     "verdict": "right",
+     "note": "The offer email is from 30 April."
+    },
+    {
+     "find": "police verification",
+     "verdict": "right",
+     "note": "The police verification was finished on 22 May."
+    },
+    {
+     "find": "paying my tuition fees",
+     "verdict": "right",
+     "note": "The university received my fee on 14 May."
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "lock": 1,
+   "salt": "d24fc767180a95933cbab4b766edf130cfc4ea3c089660caec3e1bba0a4f1d32",
+   "text": "The summer was pretty hectic. I travelled to Delhi in June for my residence permit application. In July it finally got approved. August was all about finding accommodation, booking flights and preparing to leave home.",
+   "marks": [
+    {
+     "find": "I travelled to Delhi in June for my residence permit application.",
+     "verdict": "right",
+     "note": "I handed in my papers in Delhi on 25 June, then flew back in August to collect the card."
+    },
+    {
+     "find": "In July it finally got approved.",
+     "verdict": "right",
+     "note": "The permit was approved on 16 July."
+    },
+    {
+     "find": "August was all about finding accommodation, booking flights",
+     "verdict": "right",
+     "note": "My room and my flight were both confirmed on 14 August.",
+     "add": "flying to Delhi a second time"
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "lock": 1,
+   "salt": "bec32e0dd0794e19e87451722a16573c2f6abc4bfdaff28f472c6f0cdfeaa727",
+   "text": "On 26 August I left Kolkata and the next day I arrived in Vilnius. I still remember struggling to get inside my Airbnb because of the entrance codes.",
+   "marks": [
+    {
+     "find": "On 26 August I left Kolkata",
+     "verdict": "right",
+     "note": "My boarding pass is stamped 26 August."
+    },
+    {
+     "find": "the next day I arrived in Vilnius",
+     "verdict": "right",
+     "note": "I was due to land at 13:25 on the 27th, after 14 hours in Amsterdam.",
+     "add": "after a night’s wait in Amsterdam"
+    },
+    {
+     "find": "I still remember struggling to get inside my Airbnb because of the entrance codes.",
+     "verdict": "none",
+     "note": "My chat with the host says nothing about the codes."
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "lock": 1,
+   "salt": "4d5877e82ab89a155a8449ecaeab4972404eff827101ab90dbe3d66c1724cca1",
+   "text": "In autumn I started university again, met new people and started learning Chinese. I turned 23 in October, away from home. In November I applied for a KubeCon scholarship.",
+   "marks": [
+    {
+     "find": "In autumn I started university again, met new people and started learning Chinese.",
+     "verdict": "right",
+     "note": "University on 2 September, Chinese around November, so autumn holds. I have no record of who was new."
+    },
+    {
+     "find": "I turned 23 in October, away from home",
+     "verdict": "right",
+     "note": "My photos from 1 October are in Vilnius.",
+     "add": "with about a dozen people in a park, which I forgot"
+    },
+    {
+     "find": "In November I applied for a KubeCon scholarship.",
+     "verdict": "right",
+     "note": "2 November. The email calls it a travel fund."
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "lock": 1,
+   "salt": "47a3297245cbb5d3f852969bebca5f62dda490f88908dcf481df79d4982041a8",
+   "text": "The best day was probably 30 April, when I got accepted into university after everything that happened last year.",
+   "marks": [
+    {
+     "find": "30 April, when I got accepted into university",
+     "verdict": "right",
+     "note": "The offer email is from 30 April."
+    }
+   ]
+  },
+  {
+   "id": "P09",
+   "lock": 1,
+   "salt": "751a0aad81e5aecfd5679c00712d7769531a3db09bcea2a933db45c02dcd23f1",
+   "text": "What I barely remember is how I spent the first few months of the year. Everything before April feels a little blurry now.",
+   "marks": [
+    {
+     "find": "Everything before April feels a little blurry now.",
+     "verdict": "none",
+     "note": "The records are thin there too. I found nothing for 14 January or 12 February, and only a photo of a screen and one search for 10 March."
+    }
+   ]
+  },
+  {
+   "id": "C01",
+   "lock": 1,
+   "salt": "f9110929a897e23b72174f5d98d9b39a65fe0c5829c84972c600bdaa1487b96b",
+   "text": "What: I started learning to cook (seen recently)\nWhen: sometime in January\nWhere: home\nSure: 50",
+   "verdict": "none",
+   "record": "I looked through my photos and my YouTube history for January and found nothing about cooking.",
+   "after": "I went through some cooking books and videos but now those are impossible to find as those are buried under huge pile of history"
+  },
+  {
+   "id": "C02",
+   "lock": 1,
+   "salt": "d9b54190e1c99e360c43c4b93d754a8fdc1c910a0e69ad13f801641588c199a8",
+   "text": "What: I started again contributing in opensource\nWhen: sometime in February\nWhere: home\nSure: 70",
+   "verdict": "none",
+   "record": "My GitHub is empty for February. My last pull request to someone else’s project was in October 2022.",
+   "after": "Just a general feeling."
+  },
+  {
+   "id": "C03",
+   "lock": 1,
+   "salt": "dfdcf64fc55782215560f98f3704a9a84cc075cd124f4fb450836d6e131033b9",
+   "text": "What: I thought of going back to college\nWhen: sometime in March\nWhere: home\nSure: 70",
+   "verdict": "date",
+   "strike": [
+    "sometime in March",
+    "5 January"
+   ],
+   "record": "On the night of 5 January I searched for a list of universities in Lithuania. By 18 March I was reading about courses.",
+   "after": "I don't remember"
+  },
+  {
+   "id": "C05",
+   "lock": 1,
+   "salt": "0fe5842558627d42cc9d0e5e5eebdbca44a688ef4934348863fdc397d0a184dd",
+   "text": "What: I started looking into studying in Lithuania\nWhen: sometime in April\nWhere: home\nSure: 80",
+   "verdict": "right",
+   "record": "A draft application to Vilnius University from 18 April."
+  },
+  {
+   "id": "C06",
+   "lock": 1,
+   "salt": "670555e832347e2ab70c812796da3313ed45dbf29b76694fcff3fa7cd80abcf8",
+   "text": "What: I decided to pursue International Business\nWhen: sometime in April\nWhere: home\nSure: 85",
+   "verdict": "right",
+   "record": "International Business is first on my draft application of 18 April."
+  },
+  {
+   "id": "C07",
+   "lock": 1,
+   "salt": "bce6c77ae5f0a5ad7737ef8c57cebc0f6ac349db4bce63912a0b5d5bfafd764d",
+   "text": "What: I applied to Vilnius University\nWhen: late April\nWhere: home\nSure: 100",
+   "verdict": "right",
+   "record": "I sent the application on 24 April."
+  },
+  {
+   "id": "C08",
+   "lock": 1,
+   "salt": "c96fcbd6d1ad56c531809275aff2dc68292ece8e8da4a8fdc19f54a6952432ed",
+   "text": "What: I received an invitation for my university interview\nWhen: 27 April\nWhere: home\nSure: 95",
+   "verdict": "right",
+   "record": "The university’s portal says I was invited on 27 April."
+  },
+  {
+   "id": "C09",
+   "lock": 1,
+   "salt": "d9c7fe77069d19f368f5a85ab933cee1a15326a49592b0bed676120c14a9f2b6",
+   "text": "What: I completed my university admission interview (seen recently)\nWhen: late April\nWhere: home\nSure: 95",
+   "verdict": "right",
+   "record": "Invited on 27 April, offer on 30 April. The interview was in between."
+  },
+  {
+   "id": "C10",
+   "lock": 1,
+   "salt": "6821cdc796dc033e276c53eb67d3854da59364745c44916e4bd6d2b2307e3a91",
+   "text": "What: I got accepted into Vilnius University\nWhen: 30 April\nWhere: home\nSure: 100",
+   "verdict": "right",
+   "record": "The offer email is from 30 April. I found the final letter from two weeks later first, and nearly marked myself wrong."
+  },
+  {
+   "id": "C11",
+   "lock": 1,
+   "salt": "ffb927bd3569d15fe6809af501161c024827a5c52936c4b9d31630100de13657",
+   "text": "What: I started preparing documents for my Lithuanian residence permit\nWhen: early May\nWhere: home\nSure: 95",
+   "verdict": "right",
+   "record": "My police clearance appointment was on 6 May. The record doesn’t say what the certificate was for. I say it was for the permit."
+  },
+  {
+   "id": "C12",
+   "lock": 1,
+   "salt": "a4e9eee49827c6b55c2b0862beadacce6e3cd70eaff18639e6d2a3cd51ccdbe5",
+   "text": "What: I went for my police clearance certificate appointment\nWhen: 6 May\nWhere: Passport Seva Kendra\nSure: 85",
+   "verdict": "right",
+   "record": "6 May, to the day."
+  },
+  {
+   "id": "C14",
+   "lock": 1,
+   "salt": "28bfa725c84ba713987c3fdffee2f88160a95e17676126150af6237e2836f64e",
+   "text": "What: I paid my first year's university tuition fee\nWhen: mid May\nWhere: home\nSure: 100",
+   "verdict": "right",
+   "record": "The university received the fee on 14 May."
+  },
+  {
+   "id": "C15",
+   "lock": 1,
+   "salt": "7daca54022228e846ebda8baeb8ff795059d9580c756e64dc1f2d81253a8bfff",
+   "text": "What: I got my police clearance certificate apostilled\nWhen: 27 May\nWhere: India\nSure: 95",
+   "verdict": "right",
+   "record": "27 May, to the day."
+  },
+  {
+   "id": "C16",
+   "lock": 1,
+   "salt": "b1911a0f727ca1bed8b96e5066558f357f8ca0d8e95582d26e7729a11ea0d93c",
+   "text": "What: I submitted my Lithuanian residence permit application online\nWhen: 1 June\nWhere: home\nSure: 100",
+   "verdict": "date",
+   "strike": [
+    "1 June",
+    "11 June"
+   ],
+   "record": "The application went in on 11 June. I was 100% sure, and ten days out."
+  },
+  {
+   "id": "C17",
+   "lock": 1,
+   "salt": "2c4e3f72bb7c2e712e1075cef9e1463386d05c5df863813c7cb5df1f3425763f",
+   "text": "What: I booked my appointment with VFS Global (seen recently)\nWhen: early June\nWhere: home\nSure: 95",
+   "verdict": "date",
+   "strike": [
+    "early June",
+    "11 June"
+   ],
+   "record": "The confirmation came on 11 June. “Early” ends on the 10th, so I missed by one day."
+  },
+  {
+   "id": "C18",
+   "lock": 1,
+   "salt": "92c14adab010e94d6460bf731181426637f2e355f6920fe4e485ed4903bcd4be",
+   "text": "What: I travelled to Delhi for my residence permit application\nWhen: late June\nWhere: New Delhi\nSure: 95",
+   "verdict": "right",
+   "record": "I handed in my papers at the centre in Delhi on 25 June. I found no ticket, so the travel day is unknown."
+  },
+  {
+   "id": "C19",
+   "lock": 1,
+   "salt": "cc41a4c43085867bfe66cc18c9291fdadeded4f3cc2e2a1525e58b1f98b1ca62",
+   "text": "What: I finally submitted my documents at VFS Global\nWhen: 25 June\nWhere: New Delhi\nSure: 100",
+   "verdict": "right",
+   "record": "The centre logged my papers at 9:29 that morning."
+  },
+  {
+   "id": "C20",
+   "lock": 1,
+   "salt": "318bb556c16715c7983613eac20faa8b47e90ecbb0d85d132893a5152711eef1",
+   "text": "What: I completed my Lithuanian immigration interview\nWhen: early July\nWhere: India\nSure: 95",
+   "verdict": "right",
+   "record": "It was on 2 July. An email from 26 June made me look wrong, but that was only the invitation."
+  },
+  {
+   "id": "C21",
+   "lock": 1,
+   "salt": "bb826515f21c579ba9c2cec328861ad9acc03cae7a8940b074f9d6e93a9665c2",
+   "text": "What: My Lithuanian residence permit got approved (seen recently)\nWhen: 16 July\nWhere: India\nSure: 95",
+   "verdict": "right",
+   "record": "The decision is dated 16 July."
+  },
+  {
+   "id": "C22",
+   "lock": 1,
+   "salt": "67de0f2878d6bf3bb9fcd5ddab54a0e513fee581dc545bfb6809fa6d46a2c4ef",
+   "text": "What: I started looking for a place to live in Vilnius\nWhen: early August\nWhere: home\nSure: 90",
+   "verdict": "date",
+   "strike": [
+    "early August",
+    "12 August"
+   ],
+   "record": "The first flat in my browser history is from 12 August. Two days later I had a room."
+  },
+  {
+   "id": "C23",
+   "lock": 1,
+   "salt": "e35ef11887b6efab2c58fdfb547742c55d084169dbe5e9bf0f0412b5d535e1da",
+   "text": "What: I booked my flight to Lithuania\nWhen: mid August\nWhere: home\nSure: 95",
+   "verdict": "right",
+   "record": "The airline confirmed my booking on 14 August."
+  },
+  {
+   "id": "C24",
+   "lock": 1,
+   "salt": "840a30074e9d940fad4fb0cee80be7eb3d928c570ba879b3c9d167a4d18bbb40",
+   "text": "What: I booked an Airbnb for a month after struggling to find accommodation (seen recently)\nWhen: mid August\nWhere: home\nSure: 100",
+   "verdict": "right",
+   "record": "Confirmed on 14 August, a few hours before my flight. The stay was five weeks, not quite a month."
+  },
+  {
+   "id": "C25",
+   "lock": 1,
+   "salt": "916a5d1f1b6e58f5b1bd4926d07979fcc6a3abd00b2ff18ca51d460acba6a46e",
+   "text": "What: I was still checking my travel documents and figuring out online check-in\nWhen: 25 August\nWhere: home\nSure: 85",
+   "verdict": "none",
+   "record": "The airline wrote to me on 24 August. Nothing shows what I did on the 25th."
+  },
+  {
+   "id": "C26",
+   "lock": 1,
+   "salt": "f867f5e209b25401c35c597d397be3b6825e5f1a476da77416600349d1e796d7",
+   "text": "What: I left Kolkata (seen recently)\nWhen: 26 August\nWhere: Kolkata Airport\nSure: 95",
+   "verdict": "right",
+   "record": "My boarding pass has the departure stamp: 26 August 2026."
+  },
+  {
+   "id": "C27",
+   "lock": 1,
+   "salt": "57a6a0c78b3078139df72b492bdd9f877c13cccafae2af5c885a419deec28f77",
+   "text": "What: I arrived in Lithuania\nWhen: 27 August\nWhere: Vilnius\nSure: 95",
+   "verdict": "right",
+   "record": "My last flight was due to land in Vilnius at 13:25 on 27 August, and my photos fit it."
+  },
+  {
+   "id": "C28",
+   "lock": 1,
+   "salt": "dc2ee9d8379f392ff73ae50b90a2e790886997c883da242585c6b305402ebb02",
+   "text": "What: I struggled to figure out how to get inside my Airbnb because of the different entrance codes\nWhen: late August\nWhere: Vilnius\nSure: 85",
+   "verdict": "none",
+   "record": "My chat with the host says nothing about it. It is one of my clearest memories, and only I have it."
+  },
+  {
+   "id": "C29",
+   "lock": 1,
+   "salt": "14dc7f20384c09364a191997c9b53757b00d7ad350ff5f45a8c47f73bca56fd0",
+   "text": "What: I started living independently in a new country\nWhen: late August\nWhere: Vilnius\nSure: 95",
+   "verdict": "right",
+   "record": "Stamped out of India on 26 August, with a room for one from the 27th."
+  },
+  {
+   "id": "C30",
+   "lock": 1,
+   "salt": "9c0fa05cdb655297fdd8996e26d89d346f6c29410a49c57791062d09c3a9d086",
+   "text": "What: I finally went back to college after years\nWhen: early September\nWhere: Vilnius University\nSure: 100",
+   "verdict": "right",
+   "record": "A photo I took in a university room on 2 September at 11:50. The screen says seven semesters."
+  },
+  {
+   "id": "C31",
+   "lock": 1,
+   "salt": "00390edbde6dd879181df3672d41a1ea8041564d5335e8c4f421951657649817",
+   "text": "What: I started learning Chinese (seen recently)\nWhen: sometime in September\nWhere: Vilnius University\nSure: 75",
+   "verdict": "date",
+   "strike": [
+    "sometime in September",
+    "around November"
+   ],
+   "record": "On 5 November an email asked which times suited us for class. The email doesn’t say if classes had begun. I say they were around November.",
+   "after": "our chinese class was around in november"
+  },
+  {
+   "id": "C32",
+   "lock": 1,
+   "salt": "962f2a19e138ad34d04af248829fcd34779c7a8030f9eb4fa0af652b640fa2d3",
+   "text": "What: I turned 23 away from home\nWhen: 1 October\nWhere: Vilnius\nSure: 100",
+   "verdict": "right",
+   "record": "My birthday, and photos of Vilnius from that day."
+  },
+  {
+   "id": "C33",
+   "lock": 1,
+   "salt": "5a9e8b0a01cfb9aa7b3fc8f893bc134012fc416d396475a3f1628ab7c65ac0ef",
+   "text": "What: I started making my dorm room more comfortable\nWhen: early October\nWhere: Vilnius\nSure: 90",
+   "verdict": "none",
+   "record": "All I found was a photo from 10 October of an energy drink. It shows nothing I bought or changed for the room."
+  },
+  {
+   "id": "C34",
+   "lock": 1,
+   "salt": "5d104ec88d635fa598f79714bd909cf3a417c10c917e2e46df03154e1330d70a",
+   "text": "What: I worked on one of my university group presentations\nWhen: around 20 October\nWhere: Vilnius University\nSure: 90",
+   "verdict": "right",
+   "record": "Three pictures on my phone from 20 October: notes, a running order for five speakers, and a script for one of them."
+  },
+  {
+   "id": "C35",
+   "lock": 1,
+   "salt": "b125a7bebfda38b4a1379b8dfdb6802f5091f410e7be6173c379106cda490781",
+   "text": "What: I applied for a scholarship to attend KubeCon in Barcelona\nWhen: 2 November\nWhere: Vilnius\nSure: 100",
+   "verdict": "right",
+   "record": "An email from 2 November at 15:21 thanks me for applying. It calls it a travel fund, not a scholarship."
+  },
+  {
+   "id": "C37",
+   "lock": 1,
+   "salt": "f962dab9ac0416db4b2f1f40391519926364373c7576219eff2f52e857ce168d",
+   "text": "What: I started practising JavaScript interview questions again (seen recently)\nWhen: 13 December\nWhere: Vilnius\nSure: 95",
+   "verdict": "right",
+   "record": "My browser shows JavaScript questions on Stack Overflow from 17:50 to 20:12 on 13 December. It doesn’t say they were for interviews."
+  },
+  {
+   "id": "C40",
+   "lock": 1,
+   "salt": "e1913bdf95d6411ff39a1310c74aeb01e35a053e535d5954c665c5ab5341e7a0",
+   "text": "What: I started looking back at everything that happened this year and thinking about turning my memories into a project\nWhen: 30 December\nWhere: Vilnius\nSure: 100",
+   "verdict": "right",
+   "record": "The first files of this project were made on the evening of 30 December."
+  },
+  {
+   "id": "D-2026-01-14",
+   "lock": 2,
+   "salt": "3855da10450fbad752f33acc8ce7078ddbf77dc022b2d88a06a3c38f9593c3d7",
+   "text": "No idea what I did that day. I was probably home in Kolkata, either on my laptop or trying to cook something.",
+   "verdict": "none",
+   "record": "I looked and found nothing."
+  },
+  {
+   "id": "D-2026-02-12",
+   "lock": 2,
+   "salt": "46bf8fe5b7a50382d361062d68b1e607fa4a9116418238cd560c88d7d4a21357",
+   "text": "I think I was getting back into open source around this time. Might've been looking for something to contribute to.",
+   "verdict": "none",
+   "record": "I looked and found nothing. My GitHub is empty for the whole month."
+  },
+  {
+   "id": "D-2026-03-10",
+   "lock": 2,
+   "salt": "78e601425a6d9832141d5b2d6545fc835e22ccbe3e67db24651bddb22120123b",
+   "text": "I was thinking about going back to college around March. Can't say what I was doing on the 10th though.",
+   "verdict": "none",
+   "record": "At 14:03 I searched for a university in India. I can’t say it was about studying there.",
+   "missing": [
+    "One photo of a screen. A game was announcing something for 17 March."
+   ],
+   "after": "I don't remember"
+  },
+  {
+   "id": "D-2026-04-18",
+   "lock": 2,
+   "salt": "1aec3c5bf160859abf79624ff078bc494e85a5d463175bb562524a3ad1141323",
+   "text": "Probably sitting at home going through different universities and checking if I was even eligible to apply.",
+   "verdict": "right",
+   "record": "Three screenshots about who can apply, one of them stamped 12:42.",
+   "missing": [
+    "I had already started a draft application to Vilnius, with three programmes on it."
+   ]
+  },
+  {
+   "id": "D-2026-05-16",
+   "lock": 2,
+   "salt": "60ab90bdfccb070bb99d9624e71ca73a29fe631da6477d3c30b85135786e57ce",
+   "text": "Somewhere around this time I paid my tuition fees. I was also busy getting all the paperwork done for my residence permit.",
+   "verdict": "right",
+   "record": "The fee arrived two days before. The police verification was finished six days after."
+  },
+  {
+   "id": "D-2026-06-22",
+   "lock": 2,
+   "salt": "23806b3e199710b4bf9f3846b27f61862372d7e8ec38df24d78501b14e1eac34",
+   "text": "My appointment in Delhi was three days away, so I'm guessing I was checking if I had all my documents ready.",
+   "verdict": "right",
+   "record": "Late that evening I was reading about travel insurance. The appointment was on the 25th, three days away."
+  },
+  {
+   "id": "D-2026-07-21",
+   "lock": 2,
+   "salt": "485ae7d3e6a264d192aceab620b7426ad61dffbf56d9f8d3cb553010af9e73e9",
+   "text": "My residence permit had already been approved by then. No clue what I did that Tuesday.",
+   "verdict": "right",
+   "record": "The permit was approved on 16 July.",
+   "missing": [
+    "That afternoon I was writing to the university about it.",
+    "At 15:58 I answered someone’s congratulations: “Absolutely, thank you so much.”",
+    "At 16:53 I paid at a bakery."
+   ]
+  },
+  {
+   "id": "D-2026-08-05",
+   "lock": 2,
+   "salt": "53370a5b7b82b53e20ba7c93f1aba5870e6c47a4eecb57e4c2f760a7b32f3139",
+   "text": "I was still in Kolkata. Might've been checking flight prices or looking for a place to stay in Vilnius.",
+   "verdict": "none",
+   "record": "I looked and found nothing.",
+   "missing": [
+    "It was the first day my residence permit was valid. The dice picked it by chance."
+   ]
+  },
+  {
+   "id": "D-2026-09-17",
+   "lock": 2,
+   "salt": "488c0c35e203b8ae1ffd1e6d0963ca2561596f31738afb40c78c7e5d240d0dfb",
+   "text": "I was already in Vilnius by then. Probably went to university that day, although I'm not sure what classes I had.",
+   "verdict": "none",
+   "record": "Nothing shows me at the university.",
+   "missing": [
+    "A map on my phone at 11:42, with the dot near Lithuania and a pin on home, in India.",
+    "A photo of a pencil drawing of a cathedral in Mexico City."
+   ]
+  },
+  {
+   "id": "D-2026-10-01",
+   "lock": 2,
+   "salt": "bb327a084d3d27ee3ee63854f2b9a727b2d902a60efa8b072244c3ade7834a75",
+   "text": "My 23rd birthday. I was in Vilnius, away from home. Went out to eat pizza with a friend. Can't say much about what I did that day.",
+   "verdict": "right",
+   "record": "A photo of a whole pizza, from that day in Vilnius.",
+   "missing": [
+    "A park, with about a dozen people."
+   ],
+   "after": "I had forgotten."
+  },
+  {
+   "id": "D-2026-11-28",
+   "lock": 2,
+   "salt": "35544762796093a7b0965fb1075fc9295916ea4927b0196d1a1df0da87d7e6ff",
+   "text": "Probably stayed in my dorm and worked on some assignments. Honestly, just guessing.",
+   "verdict": "wrong",
+   "strike": [
+    "stayed in my dorm",
+    "went out"
+   ],
+   "record": "Eight photos, from dusk until dark, all over the city.",
+   "missing": [
+    "Army trucks on the road at dusk.",
+    "A shopping centre and the TV tower, lit up.",
+    "A huge crowd at Cathedral Square. The city lit its Christmas tree that night."
+   ],
+   "after": "Went to Vilnius Outlet to do some shopping then on my way back, had to walk a km to get a bus."
+  },
+  {
+   "id": "D-2026-12-28",
+   "lock": 2,
+   "salt": "ac9949c379fed7ea21c3381f50ac8148d0db119a1229bdc24a3a338771340e6f",
+   "text": "I think I was going through previous Swift Student Challenge winners and trying to come up with an idea of my own.",
+   "verdict": "none",
+   "record": "Nothing in my browser history. I wrote this answer three days after the day itself.",
+   "missing": [
+    "A pistachio doughnut with a bite taken out.",
+    "A washing machine, still running."
+   ]
+  }
+ ]
+}

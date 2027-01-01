@@ -73,6 +73,8 @@ button:not(:disabled):active { translate: 0 1px; }
 .top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; }
 .opening .stack { width: min(70rem, 100%); margin: auto; }
 .opening .paper { padding: calc(var(--line) * 2) 3rem calc(var(--line) * 2) var(--gutter); --gutter: clamp(3rem, 8vw, 7.5rem); }
+/* short screens: the loose sheets must not cover the line above them */
+@media (max-height: 54rem) { .opening .paper { padding-block: var(--line); } .top { padding-bottom: 1.5rem; } }
 .opening .buttons { margin-top: 1.75rem; }
 h1 { font-size: clamp(2.375rem, 6.6vw, 5.75rem); line-height: 1.045; letter-spacing: -.022em; color: var(--blue); max-width: 11.5em; }
 .opening label { display: block; margin-top: var(--line); }

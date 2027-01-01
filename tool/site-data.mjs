@@ -1,5 +1,5 @@
 // Builds site/data.json from the locks and the verdicts. Refuses to write anything private.
-import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkReveal } from './lib.mjs';
@@ -66,8 +66,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     marks: json('site', 'marks.json'),
     never: readFileSync(at('private', 'never-publish.txt'), 'utf8').split('\n').map((l) => l.trim()).filter(Boolean),
   });
-  mkdirSync(at('site', 'proof'), { recursive: true });
-  for (const f of ['lock1.json', 'lock2.json', 'lock1.receipt.json', 'lock2.receipt.json', 'dice.json']) copyFileSync(at('public', f), at('site', 'proof', f));
   writeFileSync(at('site', 'data.json'), JSON.stringify(out, null, 1));
   console.log(out.count, `${out.shown.length} entries shown`);
 }
