@@ -88,7 +88,7 @@ function Year({ mine, hover }) {
       <div className="still">
         <div className="words">
           <h2>This is my whole year, one sheet for each day</h2>
-          <p>On 31 December I wrote it down from memory, then locked it so I couldn’t change a word. Out of 365 days, I could name {named.length}.{mine != null && ' Yours hangs there too, on 10 March.'}</p>
+          <p>I started it at home in Kolkata and ended it in Vilnius. On 31 December I wrote it down from memory, then locked it so I couldn’t change a word. Out of 365 days, I could name {named.length}.{mine != null && ' Yours hangs there too, on 10 March.'}</p>
           <p className="caption">{line}</p>
         </div>
         <div className="wall" data-wall />
@@ -115,7 +115,7 @@ function Believe() {
           <p>You called {called} of {known.length}. The other one has no record, so nobody can call it. Not even me.</p>
           <div className="buttons"><button className="light" onClick={() => goTo('turn')}>Turn the whole year over</button><button className="ghost" onClick={() => { setN(0); setAnswers([]); }}>Start again</button></div>
         </> : <>
-          <p>Five things I was sure about. Decide first, then the sheet turns over and shows what the records say.</p>
+          <p>Five things I was sure about, from the year I moved. Decide first, then the sheet turns over and shows what the records say.</p>
           <div className="buttons" aria-live="polite">
             {answered ? <button className="light" ref={next} onClick={() => setN(n + 1)}>{n + 1 < GAME.length ? 'Next sheet' : 'See how you did'}</button>
               : <><button className="light" onClick={() => setAnswers([...answers, true])}>I believe you</button><button className="ghost" onClick={() => setAnswers([...answers, false])}>I doubt it</button></>}
@@ -139,7 +139,7 @@ function Turn({ hover, stage }) {
   useEffect(() => {
     const look = () => {
       const r = ref.current.getBoundingClientRect(), p = -r.top / (r.height - innerHeight);
-      setStep(p < 0.12 ? 0 : p < 0.56 ? 1 : p < 0.86 ? 2 : 3);
+      setStep(p < 0.08 ? 0 : p < 0.42 ? 1 : p < 0.68 ? 2 : 3);
     };
     look(); addEventListener('scroll', look, { passive: true });
     return () => removeEventListener('scroll', look);

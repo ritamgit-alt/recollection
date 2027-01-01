@@ -83,7 +83,8 @@ h1 { font-size: clamp(2.375rem, 6.6vw, 5.75rem); line-height: 1.045; letter-spac
 
 /* the year on the wall */
 .hang { height: 170vh; }
-.hang.long { height: 520vh; }
+#year { height: 135vh; }
+.hang.long { height: 360vh; }
 .still { position: sticky; top: 0; height: 100vh; height: 100svh; padding: clamp(1.25rem, 4vh, 3rem) clamp(1rem, 4vw, 4rem) 1.5rem; display: flex; flex-direction: column; gap: 1rem; overflow: clip; }
 .wall { flex: 1; min-height: 0; }
 .months { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .4s; font-weight: 600; font-size: 1rem; }
@@ -123,6 +124,7 @@ input[type=date] { font: 600 1.0625rem/1.5rem "Hanken Grotesk", system-ui, sans-
 .add::before { display: inline-block; margin: 0 .3em -.2em .15em; }
 
 /* the page */
+#believe { min-height: 110vh; padding-block: 8vh; }
 .read { padding: 14vh clamp(.75rem, 4vw, 4rem); }
 .wide { max-width: 74rem; margin: 0 auto; --gutter: clamp(2.75rem, 7vw, 6.5rem); padding-block: calc(var(--line) * 2); }
 .wide h2 { color: var(--blue); }

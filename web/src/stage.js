@@ -168,8 +168,8 @@ export function createStage(canvas, { words, named, found, calm, months, onHover
     const active = sections.find((s) => s.getBoundingClientRect().bottom > H * 0.55) ?? sections.at(-1);
     const box = active.getBoundingClientRect(), name = active.dataset.scene;
     const run = clamp(-box.top / Math.max(1, box.height - H));
-    const turn = name === 'turn' ? clamp((run - 0.1) / 0.34) : name === 'page' || name === 'days' ? 1 : 0;
-    const fall = name === 'turn' ? clamp((run - 0.6) / 0.28) : name === 'page' || name === 'days' ? 1 : 0;
+    const turn = name === 'turn' ? clamp((run - 0.06) / 0.3) : name === 'page' || name === 'days' ? 1 : 0;
+    const fall = name === 'turn' ? clamp((run - 0.46) / 0.24) : name === 'page' || name === 'days' ? 1 : 0;
     state.wash = calm || state.first ? turn : mix(state.wash, turn, soft(0.14));
     document.documentElement.style.setProperty('--turned', state.wash.toFixed(4));
     if (name !== state.scene) { state.scene = name; state.top = name === 'proof' ? indexOf('2026-11-28') : HOME; onHover(null); state.hover = state.kept = -1; state.raised = null; state.grab = null; }
